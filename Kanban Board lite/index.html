@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TaskFlow</h1>
+    <p>Manage your tasks efficiently</p>
+</header>
+
+<div class="toolbar">
+    <input type="text" id="search" placeholder="Search tasks...">
+
+    <select id="filter">
+        <option value="all">All Labels</option>
+        <option value="blue">Blue</option>
+        <option value="purple">Purple</option>
+        <option value="green">Green</option>
+        <option value="orange">Orange</option>
+        <option value="pink">Pink</option>
+        <option value="gray">Gray</option>
+    </select>
+
+    <button onclick="clearDone()">Clear Done</button>
+</div>
+
+<div class="stats">
+    <span>To Do: <b id="todoCount">0</b></span>
+    <span>Doing: <b id="doingCount">0</b></span>
+    <span>Done: <b id="doneCount">0</b></span>
+    <span>Overdue: <b id="overdueCount">0</b></span>
+</div>
+
+<main class="board">
+
+    <section class="column" data-column="todo">
+        <h2>To Do <button onclick="addTask('todo')">+</button></h2>
+        <div class="cards" id="todo"></div>
+    </section>
+
+    <section class="column" data-column="doing">
+        <h2>Doing <button onclick="addTask('doing')">+</button></h2>
+        <div class="cards" id="doing"></div>
+    </section>
+
+    <section class="column" data-column="done">
+        <h2>Done <button onclick="addTask('done')">+</button></h2>
+        <div class="cards" id="done"></div>
+    </section>
+
+</main>
+
+<div id="announcement" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TaskFlow</h1>
+    <p>Manage your tasks efficiently</p>
+</header>
+
+<div class="toolbar">
+    <input type="text" id="search" placeholder="Search tasks...">
+
+    <select id="filter">
+        <option value="all">All Labels</option>
+        <option value="blue">Blue</option>
+        <option value="purple">Purple</option>
+        <option value="green">Green</option>
+        <option value="orange">Orange</option>
+        <option value="pink">Pink</option>
+        <option value="gray">Gray</option>
+    </select>
+
+    <button onclick="clearDone()">Clear Done</button>
+</div>
+
+<div class="stats">
+    <span>To Do: <b id="todoCount">0</b></span>
+    <span>Doing: <b id="doingCount">0</b></span>
+    <span>Done: <b id="doneCount">0</b></span>
+    <span>Overdue: <b id="overdueCount">0</b></span>
+</div>
+
+<main class="board">
+
+    <section class="column" data-column="todo">
+        <h2>To Do <button onclick="addTask('todo')">+</button></h2>
+        <div class="cards" id="todo"></div>
+    </section>
+
+    <section class="column" data-column="doing">
+        <h2>Doing <button onclick="addTask('doing')">+</button></h2>
+        <div class="cards" id="doing"></div>
+    </section>
+
+    <section class="column" data-column="done">
+        <h2>Done <button onclick="addTask('done')">+</button></h2>
+        <div class="cards" id="done"></div>
+    </section>
+
+</main>
+
+<div id="announcement" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
